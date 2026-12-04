@@ -1,0 +1,6 @@
+city,region,country,latitude,longitude,avg_high_c,avg_rain_probability_pct,comfort_score,source
+Lisbon,Lisbon District,Portugal,38.7223,-9.1393,22.4,18,82,self-created illustrative test data
+Tokyo,Tokyo,Japan,35.6762,139.6503,25.2,41,66,self-created illustrative test data
+Cape Town,Western Cape,South Africa,-33.9249,18.4241,20.1,12,89,self-created illustrative test data
+Vancouver,British Columbia,Canada,49.2827,-123.1207,17.8,52,58,self-created illustrative test data
+Bengaluru,Karnataka,India,12.9716,77.5946,27.1,23,77,self-created illustrative test data

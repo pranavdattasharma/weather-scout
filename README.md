@@ -1,4 +1,6 @@
-# Weather Scout
+# Weather Scout (## Live demo
+
+[Open Weather Scout](https://weather-scout-umsg9w3dthpdvyzaxurcdu.streamlit.app))
 
 Weather Scout is a small Streamlit app for comparing live 7-day forecasts across up to five cities. It helps a traveler or event planner quickly compare daytime comfort and rain, then gives a suggested day and a copyable/downloadable summary.
 
